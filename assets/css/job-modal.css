@@ -1,0 +1,4 @@
+.modal-dialog-scrollable .modal-body { max-height: 70vh; overflow-y: auto; }
+.job-dynamic-row { display: flex; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.job-dynamic-row input { flex: 1; min-width: 120px; }
+.btn-remove-work, .btn-remove-achieve { background: #f8d7da; border: none; border-radius: 4px; padding: 2px 8px; }
